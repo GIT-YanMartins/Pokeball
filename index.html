@@ -4,11 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pokedex</title>
-    <!-- Primeiro o normalize (local ou CDN), depois os estilos da pokedex -->
-    <link rel="stylesheet" href="./normalize.css">
-    <!-- Opcional: use APENAS um normalize; se quiser o da CDN, troque a linha acima por esta abaixo e apague a de cima -->
-    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w==" crossorigin="anonymous" referrerpolicy="no-referrer" /> -->
-    <link rel="stylesheet" href="./pokedex.css">
+    <!-- Primeiro o normalize (local), depois os estilos da pokedex -->
+    <link rel="stylesheet" href="./Assets/normalize.css">
+    <link rel="stylesheet" href="./Assets/pokedex.css">
 </head>
 <body>
     <section class="content">
@@ -40,17 +38,21 @@
             </svg>
             Pokedex
         </h1>
-        <ol class="pokemons" id="pokemonList">
-        </ol>
-                <section class="pagination">
-                    <button id="loadMoreButton"> load more </button>
-                </section>
+
+        <ol class="pokemons" id="pokemonList"></ol>
+
+        <section class="pagination">
+            <button id="loadMoreButton"> load more </button>
+        </section>
     </section>
+
     <footer class="footer">
         <p>© 2026 Pokedex</p>
     </footer>
-    <script src="./pokemon_model.js"></script>
-    <script src="./poke-api.js"></script>
-    <script src="./index.js"></script>
+
+    <script src="./Assets/pokemon_model.js"></script>
+    <script src="./Assets/poke-api.js"></script>
+    <script src="./Assets/index.js"></script>
 </body>
 </html>
+
