@@ -1,0 +1,252 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: radial-gradient(circle at 20% 0%, rgba(229, 57, 53, 0.25), transparent 45%),
+                radial-gradient(circle at 80% 10%, rgba(103, 143, 238, 0.25), transparent 40%),
+                linear-gradient(180deg, #0b1220 0%, #111827 100%);
+    color: white;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+.normal{
+    background-color: #a6a877
+}
+
+.grass {
+    background-color: #77c850
+}
+
+.fire  {
+    background-color: #ee7f30
+}
+
+.water {
+    background-color: #678fee
+}
+
+.poison{
+    background-color: purple;
+}
+
+.flying{
+    background-color: black;
+}
+
+.bug{
+    background-color: #a6b91a;
+}
+
+.dark{
+    background-color: #705746;
+}
+
+.dragon{
+    background-color: #6f35fc;
+}
+
+.electric{
+    background-color: #f7d02c;
+}
+
+.fairy{
+    background-color: #d685ad;
+}
+
+.fighting{
+    background-color: #c22e28;
+}
+
+.ghost{
+    background-color: #735797;
+}
+
+.ground{
+    background-color: #e2c06d;
+}
+
+.ice{
+    background-color: #96d9d6;
+}
+
+.psychic{
+    background-color: #f95587;
+}
+
+.rock{
+    background-color: #b6a136;
+}
+
+.steel{
+    background-color: #b7b7ce;
+}
+
+
+.pokemon{
+    margin: 0;
+    padding: 1rem;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.pokemon .detail img{
+    width: 60%;
+    max-width: 96px;
+    height: 70px;
+    object-fit: contain;
+    background-color: transparent;
+    flex-shrink: 0;
+}
+
+.type, .name{
+    color: black;
+}
+
+.pokemon .detail{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-width: 0;
+    gap: 0.5rem;
+}
+
+.pokemon .detail .types{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    min-width: 0;
+}
+
+.pokemon .detail .types .type{
+    color: white;
+    padding: .25rem .5rem;
+    font-size: .625rem;
+    text-align: center;
+    margin: .25rem 0;
+    border-radius: 1rem;
+    filter: brightness(1.1);
+    
+}
+
+.pokemon .number{
+    color: black;
+    opacity: .4;
+    text-align: right;
+    font-size: .985rem;
+}
+
+span{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.pokemon .name{
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    min-width: 0;
+    text-transform: capitalize;
+}
+
+.number .name{
+    margin: .25rem 0;
+    text-transform: capitalize;
+}
+
+.pokebox{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+}
+
+.content{
+    padding: 1rem;
+    flex: 1;
+}
+
+#Poketitle{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    margin: 0.5rem 0 1.25rem;
+    padding: 0.75rem 1rem;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 1rem;
+    backdrop-filter: blur(6px);
+}
+
+.title-ball{
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35));
+}
+
+.title-ball *{
+    vector-effect: non-scaling-stroke;
+}
+
+.footer{
+    padding: 1rem;
+    text-align: center;
+    color: rgba(255,255,255,0.8);
+}
+
+/* Mobile first: base = 1 coluna */
+.pokemons{
+    list-style: none;
+    display: grid;
+    padding: 0;
+    margin: 0;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+}
+
+section .pagination{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* A partir de 331px: 2 colunas */
+@media screen and (min-width: 331px) {
+    .pokemons{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* A partir de 576px: 3 colunas */
+@media screen and (min-width: 576px) {
+    .pokemons{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+/* A partir de 992px: 4 colunas */
+@media screen and (min-width: 992px) {
+    .content{
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    .pokemons{
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
